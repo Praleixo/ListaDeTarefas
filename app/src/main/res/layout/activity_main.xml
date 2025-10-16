@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#000000">
+
+  <TextView
+      android:id="@+id/txtTitulo"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="📝 Lista de Tarefas + Teste de Áudio"
+      android:textColor="#FFFFFF"
+      android:textSize="18sp"
+      android:gravity="center"
+      android:layout_marginBottom="8dp" />
+
+  <ListView
+      android:id="@+id/listTarefas"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_weight="1"
+      android:background="#111111"
+      android:divider="#444"
+      android:dividerHeight="1dp" />
+
+  <Button
+      android:id="@+id/btnAdicionar"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="➕ Adicionar Tarefa"
+      android:backgroundTint="#4CAF50"
+      android:textColor="#FFFFFF"
+      android:layout_marginTop="8dp" />
+
+  <Button
+      android:id="@+id/btnTestarAudio"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="🔊 Testar Saída de Áudio"
+      android:backgroundTint="#2196F3"
+      android:textColor="#FFFFFF"
+      android:layout_marginTop="8dp" />
+
+  <TextView
+      android:id="@+id/txtStatus"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="Status: aguardando..."
+      android:textColor="#FFFFFF"
+      android:gravity="center"
+      android:layout_marginTop="8dp" />
+</LinearLayout>
